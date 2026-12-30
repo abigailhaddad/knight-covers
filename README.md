@@ -9,7 +9,7 @@ Rules proved for every board of the kind, however big. Each is the worst case ov
 | Board | From size | Knights, at most | Near 100 x 100 | Older formula |
 |---|---|---|---|---|
 | both sides even | 30 | mn/8 + 1/2·m + 1/2·n - 4 | 100 x 100: 1346 | 1387 |
-| m even, n odd | 31 | mn/8 + 5/8·m + 1/2·n - 7.5 | 100 x 101: 1368 | 1400 |
+| m even, n odd | 31 | mn/8 + 3/8·m + 1/2·n + 0 | 100 x 101: 1350 | 1400 |
 | both sides odd | 31 | mn/8 + 3/8·m + 5/8·n - 3.125 | 101 x 101: 1373 | 1413 |
 <!-- /rule -->
 
@@ -33,8 +33,8 @@ done better: Lee Morgenstern's tables, which cover many rectangles, could not be
 | 9 x 9 | 14 | 14 (oeis) | same | 14 | smallest possible, proved here |
 | 10 x 10 | 16 | 16 (oeis) | same | 16 | smallest possible, proved here |
 | 11 x 11 | 21 | 21 (oeis) | same | 17 | smallest possible, proved by others |
-| 12 x 12 | 24 | 24 (oeis) | same | 22 | smallest possible, proved by others |
-| 13 x 13 | 28 | 28 (oeis) | same | 26 | smallest possible, proved by others |
+| 12 x 12 | 24 | 24 (oeis) | same | 24 | smallest possible, proved here |
+| 13 x 13 | 28 | 28 (oeis) | same | 28 | smallest possible, proved here |
 | 14 x 14 | 32 | 32 (oeis) | same | 29 | smallest possible, proved by others |
 | 15 x 15 | 36 | 36 (oeis) | same | 32 | smallest possible, proved by others |
 | 16 x 16 | 40 | 40 (oeis) | same | 34 | smallest possible, proved by others |
@@ -52,26 +52,26 @@ done better: Lee Morgenstern's tables, which cover many rectangles, could not be
 | 28 x 28 | 120 | 119 (rubin2007) | 1 more | 96 | not proved |
 | 29 x 29 | 128 | 126 (rubin2007) | 2 more | 103 | not proved |
 | 30 x 30 | 137 | 136 (rubin2007) | 1 more | 110 | not proved |
-| 31 x 31 | 147 | none found |  | 117 | not proved |
+| 31 x 31 | 146 | none found |  | 117 | not proved |
 | 31 x 32 | 147 | 148 (contest, second hand) | **1 fewer** | 121 | not proved |
-| 32 x 32 | 156 | none found |  | 125 | not proved |
-| 33 x 33 | 165 | none found |  | 132 | not proved |
-| 34 x 34 | 173 | none found |  | 140 | not proved |
+| 32 x 32 | 155 | none found |  | 125 | not proved |
+| 33 x 33 | 163 | none found |  | 132 | not proved |
+| 34 x 34 | 172 | none found |  | 140 | not proved |
 | 35 x 35 | 181 | 182 (rubin2007) | **1 fewer** | 148 | not proved |
 | 36 x 36 | 193 | none found |  | 156 | not proved |
-| 37 x 37 | 205 | none found |  | 164 | not proved |
+| 37 x 37 | 203 | none found |  | 164 | not proved |
 | 38 x 38 | 213 | none found |  | 173 | not proved |
-| 39 x 39 | 225 | none found |  | 182 | not proved |
+| 39 x 39 | 222 | none found |  | 182 | not proved |
 | 40 x 40 | 233 | 230 (contest, second hand) | 3 more | 191 | not proved |
-| 41 x 41 | 247 | none found |  | 201 | not proved |
+| 41 x 41 | 245 | none found |  | 201 | not proved |
 | 42 x 42 | 257 | none found |  | 210 | not proved |
-| 43 x 43 | 270 | none found |  | 220 | not proved |
-| 44 x 44 | 281 | none found |  | 229 | not proved |
+| 43 x 43 | 267 | none found |  | 220 | not proved |
+| 44 x 44 | 280 | none found |  | 229 | not proved |
 | 45 x 45 | 291 | 291 (rubin2007) | same | 239 | not proved |
-| 46 x 46 | 305 | none found |  | 250 | not proved |
-| 47 x 47 | 319 | none found |  | 261 | not proved |
-| 48 x 48 | 332 | none found |  | 272 | not proved |
-| 49 x 49 | 345 | none found |  | 283 | not proved |
+| 46 x 46 | 303 | none found |  | 250 | not proved |
+| 47 x 47 | 317 | none found |  | 261 | not proved |
+| 48 x 48 | 330 | none found |  | 272 | not proved |
+| 49 x 49 | 341 | none found |  | 283 | not proved |
 | 50 x 50 | 356 | 350 (contest, second hand) | 6 more | 294 | not proved |
 <!-- /squares -->
 
