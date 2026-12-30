@@ -1,0 +1,16 @@
+{
+ "about": "Smallest covers found in print or on record pages, with where each was read. read=false: seen only as a search-engine extract of the page, not on the page itself.",
+ "sources": {
+  "oeis": {"cite": "OEIS A006075, terms 1 to 21", "url": "https://oeis.org/A006075", "read": true, "proved": true},
+  "rect": {"cite": "OEIS A098604, terms as listed (from Morgenstern's table)", "url": "https://oeis.org/A098604", "read": true, "proved": false},
+  "rubin2007": {"cite": "F. Rubin, An improved method for finding knight covers, Ars Combinatoria 82 (2007), Table 1", "url": "https://combinatorialpress.com/ars-articles/volume-082-ars-articles/an-improved-method-for-finding-knight-covers/", "read": true, "proved": false},
+  "contest": {"cite": "F. Rubin, Contest Center web pages", "url": "https://www.contestcen.com/knight.htm", "read": false, "proved": false}
+ },
+ "squares": {
+  "oeis": {"1": 1, "2": 4, "3": 4, "4": 4, "5": 5, "6": 8, "7": 10, "8": 12, "9": 14, "10": 16, "11": 21, "12": 24, "13": 28, "14": 32, "15": 36, "16": 40, "17": 46, "18": 52, "19": 57, "20": 62, "21": 68},
+  "rubin2007": {"22": 75, "23": 82, "24": 88, "25": 96, "26": 102, "27": 111, "28": 119, "29": 126, "30": 136, "35": 182, "45": 291},
+  "contest": {"40": 230, "50": 350}
+ },
+ "rectangles": {"contest": {"31x32": 148}},
+ "triangle": {"rect": [1,2,4,3,4,4,4,4,4,4,5,4,4,4,5,6,4,4,4,6,8,7,6,6,6,7,8,10,8,8,8,8,8,8,11,12,9,8,8,8,8,10,12,13,14,10,8,8,8,9,12,14,14,15,16,11,8,8,8,10,12,15,16,17,19,21,12,8,8,8,10,12,16,16,18,20,22,24,13,10,10,10,12,14]}
+}

@@ -1,0 +1,6 @@
+myenv/
+__pycache__/
+beam
+finish
+*.tmp
+out/

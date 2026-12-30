@@ -1,0 +1,76 @@
+name: search
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: Search minutes per job
+        default: "25"
+permissions:
+  contents: read
+concurrency:
+  group: search
+env:
+  MINUTES: ${{ inputs.minutes || '25' }}
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [families-1, families-2, polish-1, polish-2, exact]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && make
+      - name: search from the saved covers
+        env:
+          JOB: ${{ matrix.job }}
+          SEED: ${{ github.run_number }}${{ strategy.job-index }}
+        run: |
+          case "$JOB" in
+            families-*) python build.py "$MINUTES" "$SEED" 4 ;;
+            polish-*) python polish.py "$MINUTES" "$SEED" 4 ;;
+            exact) python exact.py "$MINUTES" 1000000 ;;
+          esac
+          mkdir out && cp -r covers families exact.json out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.job }}
+          path: out
+          retention-days: 7
+  save:
+    needs: search
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && make
+      - uses: actions/download-artifact@v4
+        with:
+          path: found
+      - run: python merge.py found/* && rm -r found
+      - run: python tests.py && python verify.py && python table.py
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add covers families exact.json README.md RESULTS.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Smaller covers from run ${{ github.run_number }}"
+          git pull --rebase
+          git push

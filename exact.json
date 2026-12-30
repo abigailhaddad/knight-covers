@@ -1,0 +1,959 @@
+{
+"10x10": {
+"knights": 16
+},
+"1x1": {
+"knights": 1
+},
+"1x10": {
+"knights": 10
+},
+"1x11": {
+"knights": 11
+},
+"1x12": {
+"knights": 12
+},
+"1x13": {
+"knights": 13
+},
+"1x14": {
+"knights": 14
+},
+"1x15": {
+"knights": 15
+},
+"1x16": {
+"knights": 16
+},
+"1x17": {
+"knights": 17
+},
+"1x18": {
+"knights": 18
+},
+"1x19": {
+"knights": 19
+},
+"1x2": {
+"knights": 2
+},
+"1x20": {
+"knights": 20
+},
+"1x21": {
+"knights": 21
+},
+"1x22": {
+"knights": 22
+},
+"1x23": {
+"knights": 23
+},
+"1x24": {
+"knights": 24
+},
+"1x25": {
+"knights": 25
+},
+"1x26": {
+"knights": 26
+},
+"1x27": {
+"knights": 27
+},
+"1x28": {
+"knights": 28
+},
+"1x29": {
+"knights": 29
+},
+"1x3": {
+"knights": 3
+},
+"1x30": {
+"knights": 30
+},
+"1x31": {
+"knights": 31
+},
+"1x32": {
+"knights": 32
+},
+"1x33": {
+"knights": 33
+},
+"1x34": {
+"knights": 34
+},
+"1x35": {
+"knights": 35
+},
+"1x36": {
+"knights": 36
+},
+"1x37": {
+"knights": 37
+},
+"1x38": {
+"knights": 38
+},
+"1x39": {
+"knights": 39
+},
+"1x4": {
+"knights": 4
+},
+"1x40": {
+"knights": 40
+},
+"1x41": {
+"knights": 41
+},
+"1x42": {
+"knights": 42
+},
+"1x43": {
+"knights": 43
+},
+"1x44": {
+"knights": 44
+},
+"1x45": {
+"knights": 45
+},
+"1x46": {
+"knights": 46
+},
+"1x47": {
+"knights": 47
+},
+"1x48": {
+"knights": 48
+},
+"1x49": {
+"knights": 49
+},
+"1x5": {
+"knights": 5
+},
+"1x50": {
+"knights": 50
+},
+"1x51": {
+"knights": 51
+},
+"1x52": {
+"knights": 52
+},
+"1x53": {
+"knights": 53
+},
+"1x54": {
+"knights": 54
+},
+"1x55": {
+"knights": 55
+},
+"1x56": {
+"knights": 56
+},
+"1x57": {
+"knights": 57
+},
+"1x58": {
+"knights": 58
+},
+"1x59": {
+"knights": 59
+},
+"1x6": {
+"knights": 6
+},
+"1x60": {
+"knights": 60
+},
+"1x7": {
+"knights": 7
+},
+"1x8": {
+"knights": 8
+},
+"1x9": {
+"knights": 9
+},
+"2x10": {
+"knights": 8
+},
+"2x11": {
+"knights": 8
+},
+"2x12": {
+"knights": 8
+},
+"2x13": {
+"knights": 10
+},
+"2x14": {
+"knights": 12
+},
+"2x15": {
+"knights": 12
+},
+"2x16": {
+"knights": 12
+},
+"2x17": {
+"knights": 12
+},
+"2x18": {
+"knights": 12
+},
+"2x19": {
+"knights": 14
+},
+"2x2": {
+"knights": 4
+},
+"2x20": {
+"knights": 16
+},
+"2x21": {
+"knights": 16
+},
+"2x22": {
+"knights": 16
+},
+"2x23": {
+"knights": 16
+},
+"2x24": {
+"knights": 16
+},
+"2x25": {
+"knights": 18
+},
+"2x26": {
+"knights": 20
+},
+"2x27": {
+"knights": 20
+},
+"2x28": {
+"knights": 20
+},
+"2x29": {
+"knights": 20
+},
+"2x3": {
+"knights": 4
+},
+"2x30": {
+"knights": 20
+},
+"2x31": {
+"knights": 22
+},
+"2x32": {
+"knights": 24
+},
+"2x33": {
+"knights": 24
+},
+"2x34": {
+"knights": 24
+},
+"2x35": {
+"knights": 24
+},
+"2x36": {
+"knights": 24
+},
+"2x37": {
+"knights": 26
+},
+"2x38": {
+"knights": 28
+},
+"2x39": {
+"knights": 28
+},
+"2x4": {
+"knights": 4
+},
+"2x40": {
+"knights": 28
+},
+"2x41": {
+"knights": 28
+},
+"2x42": {
+"knights": 28
+},
+"2x43": {
+"knights": 30
+},
+"2x44": {
+"knights": 32
+},
+"2x45": {
+"knights": 32
+},
+"2x46": {
+"knights": 32
+},
+"2x47": {
+"knights": 32
+},
+"2x48": {
+"knights": 32
+},
+"2x49": {
+"knights": 34
+},
+"2x5": {
+"knights": 4
+},
+"2x50": {
+"knights": 36
+},
+"2x51": {
+"knights": 36
+},
+"2x52": {
+"knights": 36
+},
+"2x53": {
+"knights": 36
+},
+"2x54": {
+"knights": 36
+},
+"2x55": {
+"knights": 38
+},
+"2x56": {
+"knights": 40
+},
+"2x57": {
+"knights": 40
+},
+"2x58": {
+"knights": 40
+},
+"2x59": {
+"knights": 40
+},
+"2x6": {
+"knights": 4
+},
+"2x60": {
+"knights": 40
+},
+"2x7": {
+"knights": 6
+},
+"2x8": {
+"knights": 8
+},
+"2x9": {
+"knights": 8
+},
+"3x10": {
+"knights": 8
+},
+"3x11": {
+"knights": 8
+},
+"3x12": {
+"knights": 8
+},
+"3x13": {
+"knights": 10
+},
+"3x14": {
+"knights": 11
+},
+"3x15": {
+"knights": 12
+},
+"3x16": {
+"knights": 12
+},
+"3x17": {
+"knights": 12
+},
+"3x18": {
+"knights": 12
+},
+"3x19": {
+"knights": 14
+},
+"3x20": {
+"knights": 15
+},
+"3x21": {
+"knights": 16
+},
+"3x22": {
+"knights": 16
+},
+"3x23": {
+"knights": 16
+},
+"3x24": {
+"knights": 16
+},
+"3x25": {
+"knights": 18
+},
+"3x26": {
+"knights": 19
+},
+"3x27": {
+"knights": 20
+},
+"3x28": {
+"knights": 20
+},
+"3x29": {
+"knights": 20
+},
+"3x3": {
+"knights": 4
+},
+"3x30": {
+"knights": 20
+},
+"3x31": {
+"knights": 22
+},
+"3x32": {
+"knights": 23
+},
+"3x33": {
+"knights": 24
+},
+"3x34": {
+"knights": 24
+},
+"3x35": {
+"knights": 24
+},
+"3x36": {
+"knights": 24
+},
+"3x37": {
+"knights": 26
+},
+"3x38": {
+"knights": 27
+},
+"3x39": {
+"knights": 28
+},
+"3x4": {
+"knights": 4
+},
+"3x40": {
+"knights": 28
+},
+"3x41": {
+"knights": 28
+},
+"3x42": {
+"knights": 28
+},
+"3x43": {
+"knights": 30
+},
+"3x44": {
+"knights": 31
+},
+"3x45": {
+"knights": 32
+},
+"3x46": {
+"knights": 32
+},
+"3x47": {
+"knights": 32
+},
+"3x48": {
+"knights": 32
+},
+"3x49": {
+"knights": 34
+},
+"3x5": {
+"knights": 4
+},
+"3x50": {
+"knights": 35
+},
+"3x51": {
+"knights": 36
+},
+"3x52": {
+"knights": 36
+},
+"3x53": {
+"knights": 36
+},
+"3x54": {
+"knights": 36
+},
+"3x55": {
+"knights": 38
+},
+"3x56": {
+"knights": 39
+},
+"3x57": {
+"knights": 40
+},
+"3x58": {
+"knights": 40
+},
+"3x59": {
+"knights": 40
+},
+"3x6": {
+"knights": 4
+},
+"3x60": {
+"knights": 40
+},
+"3x7": {
+"knights": 6
+},
+"3x8": {
+"knights": 8
+},
+"3x9": {
+"knights": 8
+},
+"4x10": {
+"knights": 8
+},
+"4x11": {
+"knights": 8
+},
+"4x12": {
+"knights": 8
+},
+"4x13": {
+"knights": 10
+},
+"4x14": {
+"knights": 12
+},
+"4x15": {
+"knights": 12
+},
+"4x16": {
+"knights": 12
+},
+"4x17": {
+"knights": 12
+},
+"4x18": {
+"knights": 12
+},
+"4x19": {
+"knights": 14
+},
+"4x20": {
+"knights": 16
+},
+"4x21": {
+"knights": 16
+},
+"4x22": {
+"knights": 16
+},
+"4x23": {
+"knights": 16
+},
+"4x24": {
+"knights": 16
+},
+"4x25": {
+"knights": 18
+},
+"4x26": {
+"knights": 20
+},
+"4x27": {
+"knights": 20
+},
+"4x28": {
+"knights": 20
+},
+"4x29": {
+"knights": 20
+},
+"4x30": {
+"knights": 20
+},
+"4x31": {
+"knights": 22
+},
+"4x32": {
+"knights": 24
+},
+"4x33": {
+"knights": 24
+},
+"4x34": {
+"knights": 24
+},
+"4x35": {
+"knights": 24
+},
+"4x36": {
+"knights": 24
+},
+"4x37": {
+"knights": 26
+},
+"4x38": {
+"knights": 28
+},
+"4x39": {
+"knights": 28
+},
+"4x4": {
+"knights": 4
+},
+"4x40": {
+"knights": 28
+},
+"4x41": {
+"knights": 28
+},
+"4x42": {
+"knights": 28
+},
+"4x43": {
+"knights": 30
+},
+"4x44": {
+"knights": 32
+},
+"4x45": {
+"knights": 32
+},
+"4x46": {
+"knights": 32
+},
+"4x47": {
+"knights": 32
+},
+"4x48": {
+"knights": 32
+},
+"4x49": {
+"knights": 34
+},
+"4x5": {
+"knights": 4
+},
+"4x50": {
+"knights": 36
+},
+"4x51": {
+"knights": 36
+},
+"4x52": {
+"knights": 36
+},
+"4x53": {
+"knights": 36
+},
+"4x54": {
+"knights": 36
+},
+"4x55": {
+"knights": 38
+},
+"4x56": {
+"knights": 40
+},
+"4x57": {
+"knights": 40
+},
+"4x58": {
+"knights": 40
+},
+"4x59": {
+"knights": 40
+},
+"4x6": {
+"knights": 4
+},
+"4x60": {
+"knights": 40
+},
+"4x7": {
+"knights": 6
+},
+"4x8": {
+"knights": 8
+},
+"4x9": {
+"knights": 8
+},
+"5x10": {
+"knights": 9
+},
+"5x11": {
+"knights": 10
+},
+"5x12": {
+"knights": 10
+},
+"5x13": {
+"knights": 12
+},
+"5x14": {
+"knights": 12
+},
+"5x15": {
+"knights": 13
+},
+"5x16": {
+"knights": 14
+},
+"5x17": {
+"knights": 14
+},
+"5x18": {
+"knights": 15
+},
+"5x19": {
+"knights": 16
+},
+"5x20": {
+"knights": 17
+},
+"5x21": {
+"knights": 18
+},
+"5x22": {
+"knights": 18
+},
+"5x23": {
+"knights": 19
+},
+"5x24": {
+"knights": 20
+},
+"5x25": {
+"knights": 21
+},
+"5x26": {
+"knights": 22
+},
+"5x27": {
+"knights": 22
+},
+"5x28": {
+"knights": 23
+},
+"5x29": {
+"knights": 24
+},
+"5x30": {
+"knights": 24
+},
+"5x31": {
+"knights": 25
+},
+"5x32": {
+"knights": 26
+},
+"5x33": {
+"knights": 27
+},
+"5x34": {
+"knights": 28
+},
+"5x35": {
+"knights": 28
+},
+"5x36": {
+"knights": 29
+},
+"5x37": {
+"knights": 30
+},
+"5x38": {
+"knights": 31
+},
+"5x39": {
+"knights": 32
+},
+"5x40": {
+"knights": 32
+},
+"5x5": {
+"knights": 5
+},
+"5x6": {
+"knights": 6
+},
+"5x7": {
+"knights": 7
+},
+"5x8": {
+"knights": 8
+},
+"5x9": {
+"knights": 8
+},
+"6x10": {
+"knights": 12
+},
+"6x11": {
+"knights": 12
+},
+"6x12": {
+"knights": 12
+},
+"6x13": {
+"knights": 14
+},
+"6x14": {
+"knights": 16
+},
+"6x15": {
+"knights": 16
+},
+"6x16": {
+"knights": 16
+},
+"6x17": {
+"knights": 18
+},
+"6x18": {
+"knights": 20
+},
+"6x19": {
+"knights": 20
+},
+"6x20": {
+"knights": 20
+},
+"6x21": {
+"knights": 22
+},
+"6x22": {
+"knights": 24
+},
+"6x23": {
+"knights": 24
+},
+"6x24": {
+"knights": 24
+},
+"6x25": {
+"knights": 26
+},
+"6x26": {
+"knights": 28
+},
+"6x27": {
+"knights": 28
+},
+"6x6": {
+"knights": 8
+},
+"6x7": {
+"knights": 8
+},
+"6x8": {
+"knights": 8
+},
+"6x9": {
+"knights": 10
+},
+"7x10": {
+"knights": 14
+},
+"7x11": {
+"knights": 15
+},
+"7x12": {
+"knights": 16
+},
+"7x13": {
+"knights": 17
+},
+"7x14": {
+"knights": 19
+},
+"7x15": {
+"knights": 20
+},
+"7x16": {
+"knights": 21
+},
+"7x17": {
+"knights": 22
+},
+"7x18": {
+"knights": 24
+},
+"7x19": {
+"knights": 25
+},
+"7x20": {
+"knights": 26
+},
+"7x7": {
+"knights": 10
+},
+"7x8": {
+"knights": 11
+},
+"7x9": {
+"knights": 12
+},
+"8x10": {
+"knights": 14
+},
+"8x11": {
+"knights": 16
+},
+"8x12": {
+"knights": 16
+},
+"8x13": {
+"knights": 18
+},
+"8x14": {
+"knights": 20
+},
+"8x15": {
+"knights": 21
+},
+"8x8": {
+"knights": 12
+},
+"8x9": {
+"knights": 13
+},
+"9x10": {
+"knights": 15
+},
+"9x11": {
+"knights": 17
+},
+"9x12": {
+"knights": 18
+},
+"9x9": {
+"knights": 14
+}
+}
