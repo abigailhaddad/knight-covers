@@ -32,17 +32,17 @@ done better: Lee Morgenstern's tables, which cover many rectangles, could not be
 | 8 x 8 | 12 | 12 (oeis) | same | 12 | smallest possible, proved here |
 | 9 x 9 | 14 | 14 (oeis) | same | 14 | smallest possible, proved here |
 | 10 x 10 | 16 | 16 (oeis) | same | 16 | smallest possible, proved here |
-| 11 x 11 |  | 21 (oeis) |  | 17 | smaller is known |
-| 12 x 12 |  | 24 (oeis) |  | 22 | smaller is known |
-| 13 x 13 |  | 28 (oeis) |  | 26 | smaller is known |
-| 14 x 14 |  | 32 (oeis) |  | 29 | smaller is known |
-| 15 x 15 |  | 36 (oeis) |  | 32 | smaller is known |
-| 16 x 16 |  | 40 (oeis) |  | 34 | smaller is known |
-| 17 x 17 |  | 46 (oeis) |  | 39 | smaller is known |
-| 18 x 18 |  | 52 (oeis) |  | 45 | smaller is known |
-| 19 x 19 |  | 57 (oeis) |  | 50 | smaller is known |
-| 20 x 20 | 66 | 62 (oeis) | 4 more | 54 | smaller is known |
-| 21 x 21 | 72 | 68 (oeis) | 4 more | 58 | smaller is known |
+| 11 x 11 | 21 | 21 (oeis) | same | 17 | smallest possible, proved by others |
+| 12 x 12 | 24 | 24 (oeis) | same | 22 | smallest possible, proved by others |
+| 13 x 13 | 28 | 28 (oeis) | same | 26 | smallest possible, proved by others |
+| 14 x 14 | 32 | 32 (oeis) | same | 29 | smallest possible, proved by others |
+| 15 x 15 | 36 | 36 (oeis) | same | 32 | smallest possible, proved by others |
+| 16 x 16 | 40 | 40 (oeis) | same | 34 | smallest possible, proved by others |
+| 17 x 17 | 46 | 46 (oeis) | same | 39 | smallest possible, proved by others |
+| 18 x 18 | 52 | 52 (oeis) | same | 45 | smallest possible, proved by others |
+| 19 x 19 | 57 | 57 (oeis) | same | 50 | smallest possible, proved by others |
+| 20 x 20 | 63 | 62 (oeis) | 1 more | 54 | smaller is known |
+| 21 x 21 | 68 | 68 (oeis) | same | 58 | smallest possible, proved by others |
 | 22 x 22 | 76 | 75 (rubin2007) | 1 more | 62 | not proved |
 | 23 x 23 | 83 | 82 (rubin2007) | 1 more | 69 | not proved |
 | 24 x 24 | 90 | 88 (rubin2007) | 2 more | 75 | not proved |
@@ -108,6 +108,7 @@ Sources:
     python build.py 10 1        # minutes, random seed
     python polish.py 10 1
     python exact.py 10
+    python compare.py 60        # same time for each strategy, against published values
     python table.py             # rebuild the tables
 
 GitHub Actions does the same once a week, saves only smaller covers, and rebuilds the tables.

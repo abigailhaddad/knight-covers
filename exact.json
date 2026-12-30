@@ -2,6 +2,24 @@
 "10x10": {
 "knights": 16
 },
+"10x11": {
+"knights": 19
+},
+"10x12": {
+"knights": 20
+},
+"10x13": {
+"knights": 22
+},
+"10x14": {
+"knights": 23
+},
+"11x11": {
+"tried": 300000
+},
+"11x12": {
+"knights": 22
+},
 "1x1": {
 "knights": 1
 },
@@ -797,8 +815,62 @@
 "5x40": {
 "knights": 32
 },
+"5x41": {
+"knights": 33
+},
+"5x42": {
+"knights": 34
+},
+"5x43": {
+"knights": 35
+},
+"5x44": {
+"knights": 36
+},
+"5x45": {
+"knights": 36
+},
+"5x46": {
+"knights": 37
+},
+"5x47": {
+"knights": 38
+},
+"5x48": {
+"knights": 38
+},
+"5x49": {
+"knights": 39
+},
 "5x5": {
 "knights": 5
+},
+"5x50": {
+"knights": 40
+},
+"5x51": {
+"knights": 41
+},
+"5x52": {
+"knights": 42
+},
+"5x53": {
+"knights": 42
+},
+"5x54": {
+"knights": 43
+},
+"5x55": {
+"knights": 44
+},
+"5x56": {
+"knights": 45
+},
+"5x57": {
+"knights": 46
+},
+"5x58": {
+"knights": 46
 },
 "5x6": {
 "knights": 6
@@ -866,6 +938,45 @@
 "6x27": {
 "knights": 28
 },
+"6x28": {
+"knights": 28
+},
+"6x29": {
+"knights": 30
+},
+"6x30": {
+"knights": 32
+},
+"6x31": {
+"knights": 32
+},
+"6x32": {
+"knights": 32
+},
+"6x33": {
+"knights": 34
+},
+"6x34": {
+"knights": 36
+},
+"6x35": {
+"knights": 36
+},
+"6x36": {
+"knights": 36
+},
+"6x37": {
+"knights": 38
+},
+"6x38": {
+"knights": 40
+},
+"6x39": {
+"knights": 40
+},
+"6x40": {
+"knights": 40
+},
 "6x6": {
 "knights": 8
 },
@@ -911,6 +1022,33 @@
 "7x20": {
 "knights": 26
 },
+"7x21": {
+"knights": 27
+},
+"7x22": {
+"knights": 28
+},
+"7x23": {
+"knights": 30
+},
+"7x24": {
+"knights": 31
+},
+"7x25": {
+"knights": 32
+},
+"7x26": {
+"knights": 33
+},
+"7x27": {
+"knights": 34
+},
+"7x28": {
+"knights": 36
+},
+"7x29": {
+"knights": 37
+},
 "7x7": {
 "knights": 10
 },
@@ -938,6 +1076,27 @@
 "8x15": {
 "knights": 21
 },
+"8x16": {
+"knights": 22
+},
+"8x17": {
+"knights": 24
+},
+"8x18": {
+"knights": 24
+},
+"8x19": {
+"knights": 26
+},
+"8x20": {
+"knights": 28
+},
+"8x21": {
+"knights": 29
+},
+"8x22": {
+"knights": 30
+},
 "8x8": {
 "knights": 12
 },
@@ -952,6 +1111,21 @@
 },
 "9x12": {
 "knights": 18
+},
+"9x13": {
+"knights": 20
+},
+"9x14": {
+"knights": 22
+},
+"9x15": {
+"knights": 23
+},
+"9x16": {
+"knights": 24
+},
+"9x17": {
+"knights": 26
 },
 "9x9": {
 "knights": 14
